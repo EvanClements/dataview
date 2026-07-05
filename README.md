@@ -85,3 +85,6 @@ exist in the DuckDB connection `con`. Decorate it with `@register_loader` and
 list the extensions it should handle. Loaders are tried in registration order
 for the special `-`/stdin case, falling back through formats that can
 plausibly be sniffed.
+
+For a full walkthrough of adding a new loader or a new `--mode` plugin, see
+[EXTENDING.md](EXTENDING.md).
